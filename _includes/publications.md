@@ -1,4 +1,25 @@
 <style>
+.publications .pub-topic {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  margin: 2em 0 0.85em;
+  color: #52316f;
+  font-size: 1.35rem;
+  line-height: 1.25;
+}
+
+.publications .pub-topic:first-child {
+  margin-top: 1.15em;
+}
+
+.publications .pub-topic::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ddd4e7;
+}
+
 /* 容器布局：使用 Flexbox 实现垂直居中和对齐 */
 .pub-row {
   display: flex;
@@ -29,21 +50,6 @@
   box-shadow: 0 6px 12px rgba(0,0,0,0.15);
 }
 
-/* 徽章样式 - 修改点：背景改为紫色 */
-.conf-badge {
-  position: absolute;
-  top: -8px;
-  right: -8px;
-  background-color: #8e44ad; /* 修改这里：改为好看的紫色 */
-  color: #fff;
-  font-size: 0.75rem;
-  padding: 2px 8px;
-  border-radius: 4px;
-  font-weight: 600;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
-  z-index: 2;
-}
-
 /* 右侧文字区域 */
 .pub-text-col {
   flex: 1;
@@ -67,13 +73,6 @@
   color: #555;
 }
 
-.periodical {
-  margin-top: 5px;
-  font-size: 0.9rem;
-  color: #777;
-  font-style: italic;
-}
-
 /* 按钮区域 */
 .links {
   display: flex;
@@ -84,6 +83,8 @@
 
 /* 透明按钮样式 */
 .btn-outline {
+  font-family: inherit;
+  line-height: 1.5;
   display: inline-block;
   padding: 4px 12px;
   font-size: 13px;
@@ -109,8 +110,8 @@
   color: #777;
   background: transparent;
   border-color: #aaa;
-  opacity: 0.55;
-  cursor: default;
+  opacity: 0.72;
+  cursor: not-allowed;
 }
 
 .pub-text-col { min-width: 0; }
@@ -123,29 +124,15 @@
 {% include base_path %}
 
 <div class="publications">
-
-<h3>First Author/Co-First Author</h3>
-<div class="bibliography">
-{% for link in site.data.publications.main %}
-{% if link.authors contains "Shengbang Liu*" %}
-
-  {% include publication-row.html paper=link %}
-
-{% endif %}
+{% assign topics = site.data.publications.main | map: 'topic' | uniq %}
+{% for topic in topics %}
+  <h3 class="pub-topic">{{ topic | escape }}</h3>
+  <div class="bibliography">
+  {% for link in site.data.publications.main %}
+    {% if link.topic == topic %}
+      {% include publication-row.html paper=link %}
+    {% endif %}
+  {% endfor %}
+  </div>
 {% endfor %}
-</div>
-
-<h3 style="margin-top: 50px;">Co-Author</h3>
-<div class="bibliography">
-{% for link in site.data.publications.main %}
-{% if link.authors contains "Shengbang Liu" %}
-  {% unless link.authors contains "Shengbang Liu*" %}
-
-  {% include publication-row.html paper=link %}
-
-  {% endunless %}
-{% endif %}
-{% endfor %}
-</div>
-
 </div>

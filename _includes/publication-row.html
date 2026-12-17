@@ -5,7 +5,6 @@
     {% if paper.image %}
       {% assign image_path = paper.image | replace: './images/', '/images/' %}
       <img src="{{ image_path | prepend: base_path }}" class="teaser-img" alt="Overview of {{ paper.title | escape }}" loading="lazy">
-      {% if paper.conference_short %}<span class="conf-badge">{{ paper.conference_short }}</span>{% endif %}
     {% endif %}
   </div>
   <div class="pub-text-col">
@@ -27,7 +26,7 @@
         {% assign link_url = paper[link_type] | default: '' | strip %}
         {% if link_url != '' %}
           <a href="{{ link_url }}" class="btn-outline" target="_blank" rel="noopener noreferrer">{{ label }}</a>
-        {% elsif paper.pending_links %}
+        {% elsif paper.pending_links contains link_type %}
           <button class="btn-outline" type="button" disabled title="Coming soon" aria-label="{{ label }} — coming soon">{{ label }}</button>
         {% endif %}
       {% endfor %}
