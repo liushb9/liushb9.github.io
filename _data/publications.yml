@@ -1,4 +1,23 @@
 main:
+  - title: 'RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents'
+    authors: 'RUABench Team (Peihong Wang*, <strong>Shengbang Liu*</strong>, Shengjie Ye*, Xingyu Liu*, Huanming Zhang*, Yuzhuo Miao*, Mingjie Wei*, Yixian Zhang*, et al.)'
+    conference_short: 'arXiv 2026'
+    conference: 'arXiv Preprint, 2026.'
+    pdf: 'https://arxiv.org/abs/2612.25287'
+    page: 'https://ruabench.github.io/'
+    document: 'https://ruabench.github.io/docs/'
+    code: 'https://github.com/RLinf/RUABench'
+    dataset: 'https://huggingface.co/datasets/RLinf/RUABench/tree/main'
+    leaderboard: 'https://ruabench.github.io/leaderboard/'
+    community: 'https://ruabench.github.io/docs/community.html'
+    image: ./images/RUABench-fig1.webp
+
+  - title: 'Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation'
+    authors: '<strong>Shengbang Liu*</strong>, et al.'
+    conference_short: '2026'
+    conference: 'SKIM · Preprint, 2026.'
+    image: ./images/SKIM-fig1.webp
+
   - title: 'RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models'
     authors: <strong>Shengbang Liu*</strong>, Zhengye Du*, Zhilong Wan*, Honghao Su*, Chenxiang Xia, Chang Ge, Jinyang Xiao, Nan Wang, Zhipeng Hu, Huining Yuan, Shu'ang Yu, Yue Chen, Tianxing Chen, Chuankang Li, Maoqing Yao, Wenbo Ding, Yu Wang, Guanghui Ren, Chao Yu
     conference_short: '2026'
