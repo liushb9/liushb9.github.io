@@ -17,6 +17,7 @@ main:
     conference_short: 'arXiv 2026'
     conference: 'arXiv Preprint, 2026.'
     pdf: 'https://arxiv.org/abs/2612.25287'
+    pdf_label: 'Tech Report'
     page: 'https://ruabench.github.io/'
     document: 'https://ruabench.github.io/docs/'
     code: 'https://github.com/RLinf/RUABench'
