@@ -1,4 +1,54 @@
 <style>
+.publications { margin-top: 0; }
+
+h1#publications, .archive > h1.page__title {
+  margin-bottom: 0.35rem;
+}
+
+@media (min-width: 32rem) {
+  h1#publications, .archive > h1.page__title {
+    float: left;
+    margin: 0 1rem 0 0;
+  }
+
+  .publications .primary-key {
+    text-align: right;
+    line-height: 1.9rem;
+  }
+}
+
+.publications .primary-key {
+  font-size: 0.84rem;
+  color: #645e6a;
+}
+
+.publications .primary-mark {
+  display: inline-block;
+  width: 0.42rem;
+  height: 0.42rem;
+  margin: 0 0.23rem 0.11rem 0.1rem;
+  vertical-align: middle;
+  background: #76509a;
+  transform: rotate(45deg);
+}
+
+.publications .title { position: relative; }
+.publications .title .primary-mark {
+  position: absolute;
+  left: -1rem;
+  top: 0.58rem;
+  margin: 0;
+}
+
+@media (max-width: 700px) {
+  .publications .title .primary-mark {
+    left: -0.75rem;
+    top: 0.6rem;
+    width: 0.36rem;
+    height: 0.36rem;
+  }
+}
+
 .publications .pub-topic {
   display: flex;
   align-items: center;
@@ -9,8 +59,8 @@
   line-height: 1.25;
 }
 
-.publications .pub-topic:first-child {
-  margin-top: 1.15em;
+.publications .pub-topic:first-of-type {
+  margin-top: 0.85em;
 }
 
 .publications .pub-topic::after {
@@ -134,6 +184,7 @@
 {% include base_path %}
 
 <div class="publications">
+  <div class="primary-key"><span class="primary-mark" aria-hidden="true"></span> Selected major contributions</div>
 {% assign topics = site.data.publications.main | map: 'topic' | uniq %}
 {% for topic in topics %}
   <h3 class="pub-topic">{{ topic | escape }}</h3>

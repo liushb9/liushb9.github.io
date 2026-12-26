@@ -12,6 +12,7 @@ main:
 
   - title: 'RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents'
     topic: 'Agentic Robot'
+    primary_contributor: true
     authors: 'Peihong Wang*, <strong>Shengbang Liu*</strong>, Shengjie Ye*, Xingyu Liu*, Huanming Zhang*, Yuzhuo Miao*, Mingjie Wei*, Yixian Zhang*, Le Yu, Chang Ge, Haoyang Yu, Weiwen Zhu, Zhiyi He, Zhengye Du, Tianlin Li, Yufan Chen, …, Wenbo Ding, Feng Gao, Chao Yu'
     conference_short: 'arXiv 2026'
     conference: 'arXiv Preprint, 2026.'
@@ -28,6 +29,7 @@ main:
 
   - title: 'Selection, Not Compression: Adaptive Context Management for Embodied Agents in Long-Horizon Manipulation'
     topic: 'Agentic Robot'
+    primary_contributor: true
     authors: 'Jiaji Rao*, <strong>Shengbang Liu*</strong>, Yixian Zhang, Xinyu Shi, Chang Ge, Yuyang Yan, Yufan Chen, Zhilong Wan, Wenbo Li, Wenhao Tang, Yang Zhao, Gongyue Teng, Feng Gao, Ziyu Xiong, Guanghui Ren, Maoqing Yao, Yu Wang, Wenbo Ding, Chao Yu'
     conference_short: '2026'
     conference: 'SKIM · Preprint, 2026.'
@@ -38,6 +40,7 @@ main:
 
   - title: 'RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models'
     topic: 'Robot Policy Post-Training'
+    primary_contributor: true
     authors: <strong>Shengbang Liu*</strong>, Zhengye Du*, Zhilong Wan*, Honghao Su*, Chenxiang Xia, Chang Ge, Jinyang Xiao, Nan Wang, Zhipeng Hu, Huining Yuan, Shu'ang Yu, Yue Chen, Tianxing Chen, Chuankang Li, Maoqing Yao, Wenbo Ding, Yu Wang, Guanghui Ren, Chao Yu
     conference_short: '2026'
     conference: Manuscript, 2026.
@@ -54,6 +57,7 @@ main:
     image_full: /images/RoboValue-overview.png?v=d6cd68d
   - title: "Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation"
     topic: 'Robot Policy Post-Training'
+    primary_contributor: true
     authors: "Yijie Xu, Haopeng Jin, Run Zhou, <strong>Shengbang Liu*</strong>, Sixiang Chen, Hongyang Cheng, Sicheng Hu, Peterson Co, Jinwen Luo, Huajie Tan, Shanghang Zhang"
     conference_short: "arXiv 2026"
     conference: "arXiv Preprint, 2026."
@@ -62,6 +66,7 @@ main:
 
   - title: "TACO: TActile World Model as a Self-COrrector for Scalable VLA Post-Training"
     topic: 'Robot Policy Post-Training'
+    primary_contributor: true
     authors: "<strong>Shengbang Liu*</strong>, Yueru Jia*, Yuyang Yan*, Jiaming Liu*, Xinran Zhang, Qiuxuan Feng, Yandong Guo, Shiji Zhou, Boxin Shi, Shanghang Zhang"
     conference_short: "arXiv 2026"
     conference: "arXiv Preprint, 2026."
@@ -72,6 +77,7 @@ main:
 
   - title: "Video2Act: A Dual-System Video Diffusion Policy with Robotic Spatio-Motional Modeling"
     topic: 'Robot Foundation Models'
+    primary_contributor: true
     authors: "Yueru Jia*, Jiaming Liu*, <strong>Shengbang Liu*</strong>, Rui Zhou, Wanhe Yu, Yuyang Yan, Xiaowei Chi, Yandong Guo, Boxin Shi, Shanghang Zhang"
     conference_short: "arXiv 2025"
     conference: "arXiv Preprint, 2025."

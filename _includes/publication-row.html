@@ -8,7 +8,10 @@
     {% endif %}
   </div>
   <div class="pub-text-col">
-    <div class="title">{% if paper_url != '' %}<a href="{{ paper_url }}">{{ paper.title }}</a>{% else %}<span class="pub-title">{{ paper.title }}</span>{% endif %}</div>
+    <div class="title">
+      {% if paper.primary_contributor %}<span class="primary-mark" role="img" aria-label="Selected major contribution" title="Selected major contribution"></span>{% endif %}
+      {% if paper_url != '' %}<a href="{{ paper_url }}">{{ paper.title }}</a>{% else %}<span class="pub-title">{{ paper.title }}</span>{% endif %}
+    </div>
     <div class="author">{{ paper.authors }}</div>
     <div class="links">
       {% assign link_types = 'pdf,page,document,code,model,dataset,leaderboard,community' | split: ',' %}
