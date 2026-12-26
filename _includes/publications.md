@@ -73,12 +73,22 @@
   color: #555;
 }
 
+.pub-row .author strong {
+  white-space: nowrap;
+}
+
 /* 按钮区域 */
 .links {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
   margin-top: 12px;
+}
+
+.press-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: inherit;
 }
 
 /* 透明按钮样式 */

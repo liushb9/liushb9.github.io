@@ -11,17 +11,17 @@
     <div class="title">{% if paper_url != '' %}<a href="{{ paper_url }}">{{ paper.title }}</a>{% else %}<span class="pub-title">{{ paper.title }}</span>{% endif %}</div>
     <div class="author">{{ paper.authors }}</div>
     <div class="links">
-      {% assign link_types = 'pdf,page,document,code,dataset,leaderboard,community,wechat' | split: ',' %}
+      {% assign link_types = 'pdf,page,document,code,model,dataset,leaderboard,community' | split: ',' %}
       {% for link_type in link_types %}
         {% case link_type %}
           {% when 'pdf' %}{% assign label = paper.pdf_label | default: 'Paper' %}
           {% when 'page' %}{% assign label = 'Project Page' %}
           {% when 'document' %}{% assign label = 'Document' %}
           {% when 'code' %}{% assign label = 'Code' %}
+          {% when 'model' %}{% assign label = 'Model' %}
           {% when 'dataset' %}{% assign label = 'Dataset' %}
           {% when 'leaderboard' %}{% assign label = 'Leaderboard' %}
           {% when 'community' %}{% assign label = 'Community' %}
-          {% when 'wechat' %}{% assign label = '具身智能之心' %}
         {% endcase %}
         {% assign link_url = paper[link_type] | default: '' | strip %}
         {% if link_url != '' %}
@@ -30,6 +30,12 @@
           <button class="btn-outline" type="button" disabled title="Coming soon" aria-label="{{ label }} — coming soon">{{ label }}</button>
         {% endif %}
       {% endfor %}
+      {% if paper.jiqizhixin or paper.wechat %}
+        <span class="press-links">
+          {% if paper.jiqizhixin %}<a href="{{ paper.jiqizhixin }}" class="btn-outline" target="_blank" rel="noopener noreferrer">机器之心</a>{% endif %}
+          {% if paper.wechat %}<a href="{{ paper.wechat }}" class="btn-outline" target="_blank" rel="noopener noreferrer">具身智能之心</a>{% endif %}
+        </span>
+      {% endif %}
       {% if paper.notes %}<span style="font-size: 13px; margin-left: 5px;"><i style="color:#e74d3c">{{ paper.notes }}</i></span>{% endif %}
     </div>
   </div>

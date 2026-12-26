@@ -1,4 +1,15 @@
 main:
+  - title: 'RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents'
+    topic: 'Agentic Robot'
+    authors: 'Zhexuan Xu*, Yuchen Yan*, Zuojun Li, Ke Cheng, …, Wenhao Tang, Wenbo Li, Yinuo Chen, Qi Yao, Ke Yang, Weiyang Wang, <strong>Shengbang Liu</strong>, Yufan Chen, Haoyang Yu, Tianlin Li, Quanlu Zhang, Boxun Li, Feng Gao, Chao Yu, Yu Wang'
+    conference_short: 'arXiv 2026'
+    conference: 'arXiv Preprint, 2026.'
+    pdf: 'https://arxiv.org/abs/2612.41437'
+    page: 'https://rua-r1.github.io/'
+    code: 'https://github.com/RLinf/RLinf/tree/reproduce/rua-r1'
+    model: 'https://huggingface.co/RLinf/RUA-R1'
+    image: ./images/RUA-R1-fig1.webp
+
   - title: 'RUABench: A Real-Time Dynamic Manipulation Benchmark for Robot-Use Agents'
     topic: 'Agentic Robot'
     authors: 'Peihong Wang*, <strong>Shengbang Liu*</strong>, Shengjie Ye*, Xingyu Liu*, Huanming Zhang*, Yuzhuo Miao*, Mingjie Wei*, Yixian Zhang*, Le Yu, Chang Ge, Haoyang Yu, Weiwen Zhu, Zhiyi He, Zhengye Du, Tianlin Li, Yufan Chen, …, Wenbo Ding, Feng Gao, Chao Yu'
@@ -11,6 +22,7 @@ main:
     dataset: 'https://huggingface.co/datasets/RLinf/RUABench/tree/main'
     leaderboard: 'https://ruabench.github.io/leaderboard/'
     community: 'https://ruabench.github.io/docs/community.html'
+    jiqizhixin: 'https://mp.weixin.qq.com/s/8BXOCV7wlcBZHsP693HDSg'
     wechat: 'https://mp.weixin.qq.com/s/KxIA-p0aYcTxXuGS2NHeXw'
     image: ./images/RUABench-fig1.webp
 
@@ -19,7 +31,9 @@ main:
     authors: 'Jiaji Rao*, <strong>Shengbang Liu*</strong>, Yixian Zhang, Xinyu Shi, Chang Ge, Yuyang Yan, Yufan Chen, Zhilong Wan, Wenbo Li, Wenhao Tang, Yang Zhao, Gongyue Teng, Feng Gao, Ziyu Xiong, Guanghui Ren, Maoqing Yao, Yu Wang, Wenbo Ding, Chao Yu'
     conference_short: '2026'
     conference: 'SKIM · Preprint, 2026.'
-    pending_links: [pdf, page, code]
+    pdf: 'https://arxiv.org/abs/2612.39037'
+    page: 'https://rpent-skim.github.io/'
+    code: 'https://github.com/RLinf/RPent/tree/dev/rpent-skim'
     image: ./images/SKIM-fig1.webp
 
   - title: 'RoboValue: A Fine-Grained Sim-and-Real Benchmark for Unified Evaluation of Robotic Value Models'
