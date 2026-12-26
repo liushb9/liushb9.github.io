@@ -58,7 +58,6 @@ main:
     image_full: /images/RoboValue-overview.png?v=d6cd68d
   - title: "Robo-Dopamine 2.0: History-Conditioned and OOD-Aware Process Reward Modeling for Robotic Manipulation"
     topic: 'Robot Policy Post-Training'
-    primary_contributor: true
     authors: "Yijie Xu, Haopeng Jin, Run Zhou, <strong>Shengbang Liu*</strong>, Sixiang Chen, Hongyang Cheng, Sicheng Hu, Peterson Co, Jinwen Luo, Huajie Tan, Shanghang Zhang"
     conference_short: "arXiv 2026"
     conference: "arXiv Preprint, 2026."
